@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+  />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#1b0714" />
+  <title>Our Story — Scroll Chapter by Chapter</title>
+
+  <!-- Elegant Editorial & Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Animated Canvas (Starlight & Interactive Heart Bursts) -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Dynamic Aurora / Mood Gradient Backdrop -->
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+    <div class="aurora-orb orb-3"></div>
+  </div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Fixed Floating Glass Top Bar (iPhone & iPad Safe-Area Aware) -->
+  <header class="top-bar" id="top-bar">
+    <div class="top-bar-inner">
+      <div class="progress-segments" id="progress-segments" role="navigation" aria-label="Story Chapters"></div>
+      <div class="top-actions">
+        <span class="chapter-pill" id="chapter-pill">Prologue</span>
+        <button
+          type="button"
+          class="icon-btn"
+          id="sound-toggle"
+          aria-label="Toggle ambient chimes"
+          title="Toggle ambient chimes"
+        >
+          <svg class="icon-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" stroke-linecap="round" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" stroke-linecap="round" />
+          </svg>
+          <svg class="icon-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="23" y1="9" x2="17" y2="15" stroke-linecap="round" />
+            <line x1="17" y1="9" x2="23" y2="15" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Vertical Scrollable Story Feed -->
+  <main id="story-feed" class="story-feed">
+    <!-- Prologue, Chapters & Finale are rendered vertically here -->
+  </main>
+
+  <!-- Fullscreen Photo Lightbox for iOS/iPad Tap-to-Zoom -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Photo preview">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+      </svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="story.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
